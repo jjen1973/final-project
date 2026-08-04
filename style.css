@@ -285,7 +285,7 @@ FEATURES ↓
 }
 
 #features .container {
-  padding: 80px 0;
+  padding: 64px 0;
 }
 
 #features .row__narrow {
@@ -296,7 +296,7 @@ FEATURES ↓
 
 .features__title {
   text-align: center;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1;
   font-weight: 700;
   letter-spacing: 2px;
@@ -304,40 +304,45 @@ FEATURES ↓
 }
 
 .features__heading {
-  margin-top: 22px;
+  margin-top: 16px;
   text-align: center;
-  font-size:48px;
+  font-size: 42px;
   line-height: 1.15;
   letter-spacing: -1px;
 }
 
 .features__para {
-  margin-top: 24px;
-  max-width: 760px;
+  margin-top: 16px;
+  max-width: 680px;
   text-align: center;
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.6;
   color: #7c8ba1;
 }
 
 .features__grid {
-  margin-top: 78px;
+  margin-top: 56px;
   width: 100%;
   display: flex;
   flex-wrap: wrap;
-  row-gap: 58px;
+  column-gap: 20px;
+  row-gap: 36px;
+  max-width: 1060px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 24px;
 }
 
 .feature {
-  width: calc(100% / 3);
+  width: calc((100% - 40px) / 3);
   display: flex;
   align-items: flex-start;
-  padding: 0 18px;
+  padding: 0;
 }
 
 .feature__icon--wrapper {
-  width: 72px;
-  height: 72px;
+  width: 62px;
+  height: 62px;
   border: 1px solid #e5e7eb;
   border-radius: 50%;
   display: flex;
@@ -347,23 +352,23 @@ FEATURES ↓
 }
 
 .feature__icon {
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
 }
 
 .feature__text {
-  margin-left: 18px;
+  margin-left: 14px;
 }
 
 .feature__name {
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1.1;
 }
 
 .feature__desc {
-  margin-top: 14px;
-  font-size: 16px;
-  line-height: 1.8;
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
   color: #7c8ba1;
 }
 
@@ -385,7 +390,7 @@ QUALITY WORK ↓
 }
 
 .quality__label {
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1;
   font-weight: 700;
   letter-spacing: 2px;
@@ -394,7 +399,7 @@ QUALITY WORK ↓
 
 .quality__title {
   margin-top: 22px;
-  font-size: 36
+  font-size: 24
   px;
   line-height: 1.15;
   letter-spacing: -1px;
@@ -468,7 +473,7 @@ STEPS ↓
 
 .steps__title {
   margin-top: 22px;
-  font-size: 36px;
+  font-size: 24px;
   line-height: 1.15;
   letter-spacing: -1px;
 }
@@ -480,7 +485,7 @@ STEPS ↓
 }
 
 .step__number {
-  font-size: 36px;
+  font-size: 24px;
   line-height: 1;
   font-weight: 600;
   color: #cbd5e0;
@@ -530,7 +535,7 @@ VALUES ↓
 
 .values__title {
   margin-top: 22px;
-  font-size: 48px;
+  font-size: 36px;
   line-height: 1.15;
   letter-spacing: -1px;
 }
@@ -559,7 +564,7 @@ PRICING ↓
 }
 
 .pricing__label {
-  font-size: 25px;
+  font-size: 18px;
   line-height: 1;
   font-weight: 700;
   letter-spacing: 2px;
@@ -569,7 +574,7 @@ PRICING ↓
 .pricing__title {
   margin-top: 22px;
   text-align: center;
-  font-size: 48px;
+  font-size: 36px;
   line-height: 1.15;
   letter-spacing: -1px;
 }
@@ -578,7 +583,7 @@ PRICING ↓
   margin-top: 24px;
   max-width: 760px;
   text-align: center;
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.75;
   color: #7c8ba1;
 }
@@ -711,7 +716,7 @@ TESTIMONIALS ↓
 }
 
 .testimonials__label {
-  font-size: 25px;
+  font-size: 18px;
   line-height: 1;
   font-weight: 700;
   letter-spacing: 2px;
@@ -720,14 +725,14 @@ TESTIMONIALS ↓
 
 .testimonials__title {
   margin-top: 22px;
-  font-size: 63px;
+  font-size: 24px;
   line-height: 1.15;
   letter-spacing: -1px;
 }
 
 .testimonials__para {
   margin-top: 22px;
-  font-size: 20px;
+  font-size: 18px;
   line-height: 1.75;
   color: #7c8ba1;
 }
@@ -791,7 +796,7 @@ START / CALL TO ACTION ↓
 
 .start__title {
   width: 52%;
-  font-size: 58px;
+  font-size: 24px;
   line-height: 1.25;
   color: #f7fafc;
   position: relative;
@@ -809,7 +814,7 @@ START / CALL TO ACTION ↓
   border: none;
   border-radius: 999px;
   padding: 22px 44px;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
   color: #f7fafc;
   cursor: pointer;
@@ -877,14 +882,14 @@ footer::after {
 }
 
 .footer__title {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
   letter-spacing: 1px;
   color: #f7fafc;
 }
 
 .footer__link {
-  margin-top: 18px;
+  margin-top: 16px;
   font-size: 28px;
   text-decoration: none;
   color: #f7fafc;
@@ -916,13 +921,13 @@ footer::after {
 
 .footer__brand-text {
   margin-left: 10px;
-  font-size: 40px;
+  font-size: 36px;
   font-weight: 700;
   color: #f7fafc;
 }
 
 .footer__copyright {
-  font-size: 25px;
+  font-size: 18px;
   color: #cbd5e0;
 }
 
@@ -955,32 +960,32 @@ MOBILE RESPONSIVENESS ↓
 
 @media (max-width: 1280px) {
   .header__title {
-    font-size: 50px;
+    font-size: 36px;
   }
 
   .header__para {
-    font-size: 21px;
+    font-size: 18px;
   }
 
   .header__email button {
-    font-size: 20px;
+    font-size: 18px;
     padding: 15px 30px;
   }
 
   .features__heading {
-    font-size: 53px;
+    font-size: 38px;
   }
 
   .features__para {
-    font-size: 21px;
+    font-size: 15px;
   }
 
   .feature__name {
-    font-size: 35px;
+    font-size: 14px;
   }
 
   .quality__title {
-    font-size: 53px;
+    font-size: 36px;
   }
 
   .quality__para {
@@ -988,7 +993,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .steps__title {
-    font-size: 53px;
+    font-size: 36px;
   }
 
   .step__name {
@@ -1000,11 +1005,11 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .values__title {
-    font-size: 53px;
+    font-size: 36px;
   }
 
   .pricing__title {
-    font-size: 53px;
+    font-size: 36px;
   }
 
   .pricing__para {
@@ -1012,19 +1017,19 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .plan__name {
-    font-size: 22px;
+    font-size: 18px;
   }
 
   .plan__price {
-    font-size: 53px;
+    font-size: 36px;
   }
 
   .plan__target {
-    font-size: 28px;
+    font-size: 18px;
   }
 
   .testimonials__title {
-    font-size: 53px;
+    font-size: 36px;
   }
 
   .testimonials__para {
@@ -1032,7 +1037,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .start__title {
-    font-size: 48px;
+    font-size: 36px;
   }
 
   .start__button {
@@ -1048,11 +1053,11 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .footer__brand-text {
-    font-size: 35px;
+    font-size: 24px;
   }
 
   .footer__copyright {
-    font-size: 20px;
+    font-size: 18px;
   }
 }
 
@@ -1093,19 +1098,21 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .features__heading {
-    font-size: 45px;
+    font-size: 30px;
   }
 
   .features__grid {
-    row-gap: 42px;
+    column-gap: 20px;
+    row-gap: 28px;
+    padding: 0 20px;
   }
 
   .feature {
-    width: 50%;
+    width: calc((100% - 20px) / 2);
   }
 
   .feature__name {
-    font-size: 30px;
+    font-size: 14px;
   }
 
   #quality .row {
@@ -1125,7 +1132,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .quality__title {
-    font-size: 45px;
+    font-size: 36px;
   }
 
   #steps .row {
@@ -1151,11 +1158,11 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .steps__title {
-    font-size: 45px;
+    font-size: 24px;
   }
 
   .step__name {
-    font-size: 35px;
+    font-size: 24px;
   }
 
   .values__left,
@@ -1165,11 +1172,11 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .values__title {
-    font-size: 45px;
+    font-size: 36px;
   }
 
   .pricing__title {
-    font-size: 45px;
+    font-size: 36px;
   }
 
   .pricing__plans {
@@ -1198,7 +1205,7 @@ MOBILE RESPONSIVENESS ↓
   .start__title {
     width: 100%;
     text-align: center;
-    font-size: 43px;
+    font-size: 36px;
   }
 
   .footer__columns {
@@ -1216,17 +1223,17 @@ MOBILE RESPONSIVENESS ↓
   }
 
   footer {
-    padding: 80px 32px;
+    padding: 72px 32px;
   }
 }
 
 @media (max-width: 768px) {
   .header__title {
-    font-size: 43px;
+    font-size: 36px;
   }
 
   .header__para {
-    font-size: 18px;
+    font-size: 16px;
   }
 
   .header__email {
@@ -1249,24 +1256,26 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .header__email button {
-    font-size: 20px;
+    font-size: 16px;
     padding: 14px 24px;
   }
 
   .features__title {
-    font-size: 18px;
+    font-size: 13px;
   }
 
   .features__heading {
-    font-size: 36px;
+    font-size: 24px;
   }
 
   .features__para {
-    font-size: 17px;
+    font-size: 14px;
   }
 
   .features__grid {
-    margin-top: 56px;
+    margin-top: 42px;
+    row-gap: 24px;
+    padding: 0 8px;
   }
 
   .feature {
@@ -1276,27 +1285,27 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .feature__name {
-    font-size: 28px;
+    font-size: 14px;
   }
 
   .quality__label {
-    font-size: 18px;
+    font-size: 16px;
   }
 
   .quality__title {
-    font-size: 36px;
-  }
-
-  .quality__para {
-    font-size: 17px;
-  }
-
-  .steps__label {
     font-size: 18px;
   }
 
+  .quality__para {
+    font-size: 16px;
+  }
+
+  .steps__label {
+    font-size: 16px;
+  }
+
   .steps__title {
-    font-size: 36px;
+    font-size: 24px;
   }
 
   .step {
@@ -1305,15 +1314,15 @@ MOBILE RESPONSIVENESS ↓
 
   .step__number {
     width: 62px;
-    font-size: 43px;
+    font-size: 36px;
   }
 
   .step__name {
-    font-size: 28px;
+    font-size: 18px;
   }
 
   .step__desc {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .values__label {
@@ -1321,7 +1330,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .values__title {
-    font-size: 36px;
+    font-size: 24px;
   }
 
   .values__img--wrapper {
@@ -1333,11 +1342,11 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .pricing__title {
-    font-size: 36px;
+    font-size: 24px;
   }
 
   .pricing__para {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .plan__main,
@@ -1347,15 +1356,15 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .plan__price {
-    font-size: 45px;
+    font-size: 24px;
   }
 
   .plan__target {
-    font-size: 25px;
+    font-size: 18px;
   }
 
   .plan__feature {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .testimonials__label {
@@ -1363,7 +1372,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .testimonials__title {
-    font-size: 36px;
+    font-size: 24px;
   }
 
   .testimonials__para {
@@ -1375,7 +1384,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .start__title {
-    font-size: 35px;
+    font-size: 24px;
   }
 
   .start__actions {
@@ -1404,7 +1413,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .footer__brand-text {
-    font-size: 30px;
+    font-size: 18px;
   }
 
   .footer__copyright {
