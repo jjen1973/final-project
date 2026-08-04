@@ -708,7 +708,18 @@ TESTIMONIALS ↓
 
 #testimonials .row {
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.testimonials__img--wrapper {
+  width: 42%;
+}
+
+.testimonials__img {
+  width: 100%;
+  display: block;
 }
 
 .testimonials__content {
@@ -741,7 +752,8 @@ TESTIMONIALS ↓
   margin-top: 28px;
   display: flex;
   align-items: center;
-  gap: 16px;
+  justify-content: space-between;
+  gap: 20px;
 }
 
 .testimonial__photo {
@@ -1194,6 +1206,11 @@ MOBILE RESPONSIVENESS ↓
     width: 100%;
     max-width: 720px;
     text-align: center;
+  }
+
+  .testimonials__img--wrapper {
+    width: 100%;
+    max-width: 520px;
   }
 
   .start__wrapper {
